@@ -1,0 +1,38 @@
+.heading{
+    margin-left: 100px;
+    font-size: 24px;
+    font-weight: 700;
+}
+ul{
+    margin-bottom: -20px;
+}
+.blu{
+background-color: blue;
+list-style: none ;
+}
+.odd{
+    padding: 10px;
+    list-style: "□" 
+}
+span{
+    margin-left: 25px;
+}
+.grai{
+background-color: grey;
+list-style: none ;
+}
+.crossed{
+    padding: 10px;
+    list-style: "☑" ;
+}
+.cros{
+    text-decoration: line-through;
+}
+.agua{
+   background-color: aqua;
+   list-style: none ;
+}
+.even{
+    padding: 10px;
+    list-style: "□" 
+}
